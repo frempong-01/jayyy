@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Someone Special ❤️</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:wght@500&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <section id="page1" class="section hero-bg">
+        <img src="profile.jpeg" class="profile-pic" alt="Photo">
+        <h1>Hey you… ❤️</h1>
+        <p>I made something small, just for you.</p>
+        <button onclick="nextPage(1)">Tap to begin</button>
+    </section>
+
+    <section id="page2" class="section hidden">
+        <h2>Reminder: You’re actually my favorite human… don’t tell the others 🤫</h2>
+        <p>Your vibe is unmatched. Your heart? Elite. Your friendship? Legendary status.</p>
+        <p>The world genuinely feels better with you in it, and I’m lucky I get front-row seats.</p>
+        <p>Don’t ever forget how amazing you are 💫</p>
+        <button onclick="nextPage(2)">More appreciation incoming 🚀</button>
+    </section>
+
+    <section id="page3" class="section hidden">
+        <h1>❤️</h1>
+        <h2>I’m not saying you changed my life… but things have felt a lot brighter since you’ve been in it 💖</h2>
+        <button onclick="nextPage(3)">A bit closer… ✨</button>
+    </section>
+
+    <section id="page4" class="section hidden">
+        <h1>Happy Valentine’s Day 💘</h1>
+        <p>Thank you for being you.</p>
+        <p>I’m really grateful to have you in my life.</p>
+        <h2 class="niky">- Jayyy 🤭</h2>
+        <button onclick="nextPage(4)">See one last thing...</button>
+    </section>
+
+    <section id="page5" class="section hidden">
+        
+    <div class="layout-container">
+        
+        <div class="row-top">
+            <!-- WAS IMAGE → NOW VIDEO -->
+            <video class="media-item pic-1" autoplay muted loop playsinline>
+                <source src="top-video.mp4" type="video/mp4">
+            </video>
+
+            <div class="small-heart-text">I &hearts; U</div>
+        </div>
+
+        <div class="row-middle">
+            <!-- NOW ALSO A VIDEO (keeps same size as image) -->
+            <video class="media-item final-video" autoplay muted loop playsinline>
+                <source src="middle-video.mp4" type="video/mp4">
+            </video>
+        </div>
+
+
+        <div class="row-bottom">
+            <div class="big-heart-text">
+                Love<br>you
+            </div>
+
+            <!-- WAS IMAGE → NOW VIDEO -->
+            <video class="media-item pic-2" autoplay muted loop playsinline>
+                <source src="bottom-video.mp4" type="video/mp4">
+            </video>
+        </div>
+
+    </div>
+</section>
+
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
